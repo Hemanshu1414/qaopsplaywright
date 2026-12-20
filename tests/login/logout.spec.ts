@@ -9,7 +9,9 @@ import {
   PASSWORD
 } from '../../utils/constants';
 
-test.describe('Logout Functionality', () => {
+test.describe('Logout Functionality', {
+  tag: '@smoke'
+}, () => {
 
   test('TC_LOGIN_08 - Successful Logout @smoke',
     async ({ page }) => {

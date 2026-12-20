@@ -15,6 +15,7 @@ from '../../utils/constants';
 
 test(
  'Valid Login',
+ { tag: '@smoke' },
  async ({ page }) => {
 
     const login =
@@ -25,7 +26,9 @@ test(
 
     await login.navigate();
 
-    await login.login(
+    await login.verifyLoginFormVisible();
+
+    await login.loginAndVerifySuccess(
        USERNAME,
        PASSWORD
     );

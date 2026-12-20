@@ -4,7 +4,9 @@ import { LoginPage } from '../../pages/LoginPage';
 
 import { invalidLoginData } from '../../test-data/invalidLoginData';
 
-test.describe('OrangeHRM Invalid Login Tests', () => {
+test.describe('OrangeHRM Invalid Login Tests', {
+  tag: '@smoke'
+}, () => {
 
   for (const data of invalidLoginData) {
 
