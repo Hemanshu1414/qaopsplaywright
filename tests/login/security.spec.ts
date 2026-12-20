@@ -4,7 +4,9 @@ import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
 import { DashboardPage } from '../../pages/DashboardPage';
 
-test.describe('Authentication Security Tests', () => {
+test.describe('Authentication Security Tests', {
+  tag: '@smoke'
+}, () => {
 
   test('Unauthenticated user cannot access Dashboard',
     async ({ page }) => {
