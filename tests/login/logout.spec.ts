@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../../fixtures/pageFixtures';
 
 import { LoginPage } from '../../pages/LoginPage';
 
