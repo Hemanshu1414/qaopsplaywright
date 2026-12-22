@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../../fixtures/pageFixtures';
 
 test('ESS user cannot access Admin page',
   async ({ page }) => {

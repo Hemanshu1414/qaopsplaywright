@@ -1,5 +1,5 @@
 
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../../fixtures/pageFixtures';
 
 import { LoginPage } from '../../pages/LoginPage';
 import { DashboardPage } from '../../pages/DashboardPage';
@@ -44,12 +44,14 @@ test.describe('Authentication Security Tests', {
       await dashboardPage.logout();
 
       // Step 5: Try accessing Dashboard again
-      await page.goto('/web/index.php/dashboard/index', {
-        waitUntil: 'domcontentloaded'
-      });
+     await page.goto('/web/index.php/dashboard/index', {
+     waitUntil: 'commit',
+    });
 
-      // Step 6: Verify redirect to Login
-      await expect(page).toHaveURL(/\/auth\/login/);
+      await expect(page).toHaveURL(
+      /\/auth\/login/,
+      { timeout: 15000 }
+    );
 
     });
 
